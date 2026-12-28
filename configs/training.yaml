@@ -1,0 +1,5 @@
+data_dir: results/raw/scheduler
+epochs: 300
+learning_rate: 0.001
+gpu_only_weight: 4.0
+checkpoint: results/local/latency_predictor_log_gpu_weighted_4.pt

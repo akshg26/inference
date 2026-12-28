@@ -1,0 +1,10 @@
+.pixi/
+__pycache__/
+*.trace/
+.DS_Store
+.venv/
+*.py[cod]
+*.log
+*.tmp
+results/local/
+matmul_traces/
